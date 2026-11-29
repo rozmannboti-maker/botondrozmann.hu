@@ -25,7 +25,7 @@ export const FOOTER = {
   subscribe: { label: "Írj nekem", href: MAILTO },
   socials: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/botond-rozmann-4ba3093b3/" },
-    { label: "Facebook", href: "https://www.facebook.com/share/1Mas7NhFbR/" },
+    { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61560172996643" },
     { label: "Insta", href: "https://www.instagram.com/rozmannboti/" },
   ],
 };

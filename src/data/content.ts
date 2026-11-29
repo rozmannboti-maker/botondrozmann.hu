@@ -36,7 +36,7 @@ export const CONTACT = {
   email: "rozmann.boti@gmail.com",
   socials: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/botond-rozmann-4ba3093b3/" },
-    { label: "Facebook", href: "https://www.facebook.com/share/1Mas7NhFbR/" },
+    { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61560172996643" },
     { label: "Instagram", href: "https://www.instagram.com/rozmannboti/" },
   ],
 };
